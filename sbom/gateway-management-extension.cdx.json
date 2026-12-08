@@ -49,8 +49,8 @@
     "component": {
       "type": "library",
       "name": "gateway-management-extension",
-      "version": "1f630aec17a19aad1ccbfa1ecc5bfa1f3dc33b2c",
-      "bom-ref": "pkg:github/thingsboard/gateway-management-extensions@1f630aec17a19aad1ccbfa1ecc5bfa1f3dc33b2c",
+      "version": "432dbb72ebd8b2560455bbf1fff3d321269fc37f",
+      "bom-ref": "pkg:github/thingsboard/gateway-management-extensions@432dbb72ebd8b2560455bbf1fff3d321269fc37f",
       "supplier": {
         "name": "ThingsBoard, Inc.",
         "url": [
@@ -75,10 +75,10 @@
           }
         }
       ],
-      "purl": "pkg:github/thingsboard/gateway-management-extensions@1f630aec17a19aad1ccbfa1ecc5bfa1f3dc33b2c",
+      "purl": "pkg:github/thingsboard/gateway-management-extensions@432dbb72ebd8b2560455bbf1fff3d321269fc37f",
       "externalReferences": [
         {
-          "url": "https://github.com/thingsboard/gateway-management-extensions/tree/1f630aec17a19aad1ccbfa1ecc5bfa1f3dc33b2c",
+          "url": "https://github.com/thingsboard/gateway-management-extensions/tree/432dbb72ebd8b2560455bbf1fff3d321269fc37f",
           "type": "vcs"
         }
       ]
@@ -244,7 +244,7 @@
   ],
   "dependencies": [
     {
-      "ref": "pkg:github/thingsboard/gateway-management-extensions@1f630aec17a19aad1ccbfa1ecc5bfa1f3dc33b2c",
+      "ref": "pkg:github/thingsboard/gateway-management-extensions@432dbb72ebd8b2560455bbf1fff3d321269fc37f",
       "dependsOn": [
         "pkg:npm/%40angular/core@18.2.6",
         "pkg:npm/echarts@5.5.4-TB?download_url=https%3A%2F%2Fgithub.com%2Fthingsboard%2Fecharts%2Farchive%2F5.5.4-TB.tar.gz"
