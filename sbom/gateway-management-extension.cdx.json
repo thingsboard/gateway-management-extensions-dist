@@ -49,8 +49,8 @@
     "component": {
       "type": "library",
       "name": "gateway-management-extension",
-      "version": "432dbb72ebd8b2560455bbf1fff3d321269fc37f",
-      "bom-ref": "pkg:github/thingsboard/gateway-management-extensions@432dbb72ebd8b2560455bbf1fff3d321269fc37f",
+      "version": "fd50cab1aa73451c0bded7df59ae9b7a48a5169f",
+      "bom-ref": "pkg:github/thingsboard/gateway-management-extensions@fd50cab1aa73451c0bded7df59ae9b7a48a5169f",
       "supplier": {
         "name": "ThingsBoard, Inc.",
         "url": [
@@ -61,11 +61,11 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "bfdfc14d1a5facdb1d638aac3962f0ed453dedee84ddca1e2de3732879148ff9"
+          "content": "482f91d394848493b64567fa43008aeddda758f2bfb208e09a7828b99a036e49"
         },
         {
           "alg": "SHA-512",
-          "content": "d4cba50c8b4fc0156a8878ff3fff6b0f236d078bbdb7ab2c365bf957c44bc7dafd6e5ddb44ea8b71d10c577d17612740f4821570bb7fe2ee6a67819f1bb6b427"
+          "content": "e5e80e842368cdbd4676867a8c37e3420104fc05d0869f24c342a2fd0655f0bef68a5bf8e5ff8f642a38577b4f410991fb6b8f4d16b32106cc12e4a8f43be11e"
         }
       ],
       "licenses": [
@@ -75,10 +75,10 @@
           }
         }
       ],
-      "purl": "pkg:github/thingsboard/gateway-management-extensions@432dbb72ebd8b2560455bbf1fff3d321269fc37f",
+      "purl": "pkg:github/thingsboard/gateway-management-extensions@fd50cab1aa73451c0bded7df59ae9b7a48a5169f",
       "externalReferences": [
         {
-          "url": "https://github.com/thingsboard/gateway-management-extensions/tree/432dbb72ebd8b2560455bbf1fff3d321269fc37f",
+          "url": "https://github.com/thingsboard/gateway-management-extensions/tree/fd50cab1aa73451c0bded7df59ae9b7a48a5169f",
           "type": "vcs"
         }
       ]
@@ -244,7 +244,7 @@
   ],
   "dependencies": [
     {
-      "ref": "pkg:github/thingsboard/gateway-management-extensions@432dbb72ebd8b2560455bbf1fff3d321269fc37f",
+      "ref": "pkg:github/thingsboard/gateway-management-extensions@fd50cab1aa73451c0bded7df59ae9b7a48a5169f",
       "dependsOn": [
         "pkg:npm/%40angular/core@18.2.6",
         "pkg:npm/echarts@5.5.4-TB?download_url=https%3A%2F%2Fgithub.com%2Fthingsboard%2Fecharts%2Farchive%2F5.5.4-TB.tar.gz"
