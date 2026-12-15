@@ -1,0 +1,206 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "name": "cyclonedx-library",
+          "group": "@cyclonedx",
+          "version": "10.3.0",
+          "author": "Jan Kowalleck",
+          "description": "Core functionality of CycloneDX for JavaScript (Node.js or WebBrowser).",
+          "licenses": [
+            {
+              "license": {
+                "id": "Apache-2.0"
+              }
+            }
+          ],
+          "externalReferences": [
+            {
+              "url": "https://github.com/CycloneDX/cyclonedx-javascript-library/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "git+https://github.com/CycloneDX/cyclonedx-javascript-library.git",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\""
+            },
+            {
+              "url": "https://github.com/CycloneDX/cyclonedx-javascript-library#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:constraint:engine:node",
+              "value": ">=20.18.0"
+            }
+          ]
+        }
+      ]
+    },
+    "component": {
+      "type": "library",
+      "name": "gateway-management-extension",
+      "version": "91ab459e38f07de091ebf43f58fdee8c4c8ae26a",
+      "bom-ref": "pkg:github/thingsboard/gateway-management-extensions@91ab459e38f07de091ebf43f58fdee8c4c8ae26a",
+      "supplier": {
+        "name": "ThingsBoard, Inc.",
+        "url": [
+          "https://thingsboard.io/"
+        ]
+      },
+      "description": "ThingsBoard Gateway Management Extension",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "df09fe2cd215e30a0ceef7f5eb1c73bdd18de627a5e131c1a0afcd14a86ba759"
+        },
+        {
+          "alg": "SHA-512",
+          "content": "e020cc0e979068f1a6097a26c07660caef4c52afb0dd5b65be9af224e046e51fb0b0e2b0bb8d9c5dfa71393c207cac7cf7e477c550d278e89e83f4cc4eabb2fc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:github/thingsboard/gateway-management-extensions@91ab459e38f07de091ebf43f58fdee8c4c8ae26a",
+      "externalReferences": [
+        {
+          "url": "https://github.com/thingsboard/gateway-management-extensions/tree/91ab459e38f07de091ebf43f58fdee8c4c8ae26a",
+          "type": "vcs"
+        }
+      ]
+    },
+    "supplier": {
+      "name": "ThingsBoard, Inc.",
+      "url": [
+        "https://thingsboard.io/"
+      ]
+    },
+    "properties": [
+      {
+        "name": "cdx:reproducible",
+        "value": "true"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "echarts",
+      "version": "5.5.4-TB",
+      "bom-ref": "pkg:npm/echarts@5.5.4-TB?download_url=https%3A%2F%2Fgithub.com%2Fthingsboard%2Fecharts%2Farchive%2F5.5.4-TB.tar.gz",
+      "description": "Apache ECharts is a powerful, interactive charting and data visualization library for browser",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/echarts@5.5.4-TB?download_url=https%3A%2F%2Fgithub.com%2Fthingsboard%2Fecharts%2Farchive%2F5.5.4-TB.tar.gz",
+      "externalReferences": [
+        {
+          "url": "https://github.com/thingsboard/echarts/archive/5.5.4-TB.tar.gz",
+          "type": "distribution",
+          "comment": "as detected from yarn.lock property \"resolved\""
+        },
+        {
+          "url": "https://github.com/thingsboard/echarts/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+https://github.com/thingsboard/echarts.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/thingsboard/echarts",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/echarts"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "zrender",
+      "version": "5.5.1-TB",
+      "bom-ref": "pkg:npm/zrender@5.5.1-TB?download_url=https%3A%2F%2Fgithub.com%2Fthingsboard%2Fzrender%2Farchive%2F5.5.1-TB.tar.gz",
+      "description": "A lightweight graphic library providing 2d draw for Apache ECharts",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/zrender@5.5.1-TB?download_url=https%3A%2F%2Fgithub.com%2Fthingsboard%2Fzrender%2Farchive%2F5.5.1-TB.tar.gz",
+      "externalReferences": [
+        {
+          "url": "https://github.com/thingsboard/zrender/archive/5.5.1-TB.tar.gz",
+          "type": "distribution",
+          "comment": "as detected from yarn.lock property \"resolved\""
+        },
+        {
+          "url": "https://github.com/thingsboard/zrender/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+https://github.com/thingsboard/zrender.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/thingsboard/zrender#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/zrender"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:github/thingsboard/gateway-management-extensions@91ab459e38f07de091ebf43f58fdee8c4c8ae26a",
+      "dependsOn": [
+        "pkg:npm/echarts@5.5.4-TB?download_url=https%3A%2F%2Fgithub.com%2Fthingsboard%2Fecharts%2Farchive%2F5.5.4-TB.tar.gz"
+      ]
+    },
+    {
+      "ref": "pkg:npm/echarts@5.5.4-TB?download_url=https%3A%2F%2Fgithub.com%2Fthingsboard%2Fecharts%2Farchive%2F5.5.4-TB.tar.gz",
+      "dependsOn": [
+        "pkg:npm/zrender@5.5.1-TB?download_url=https%3A%2F%2Fgithub.com%2Fthingsboard%2Fzrender%2Farchive%2F5.5.1-TB.tar.gz"
+      ]
+    },
+    {
+      "ref": "pkg:npm/zrender@5.5.1-TB?download_url=https%3A%2F%2Fgithub.com%2Fthingsboard%2Fzrender%2Farchive%2F5.5.1-TB.tar.gz"
+    }
+  ]
+}
